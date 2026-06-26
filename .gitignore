@@ -1,0 +1,22 @@
+__pycache__/
+data/
+storage/
+secrets/
+node_modules/
+frontend/dist/
+# 56MB CC-BGM-Pool: lokal vorhanden + via push_resource_assets.py auf den VPS, nicht in git
+resource/songs/
+*.db
+*.log
+_render_demo.py
+scripts/_ssh.py
+
+# Outro-Animation Intermediate-Artefakte (aus tools/brand/_build_channel_outros.py, regenerierbar)
+resource/channels/*/_mark_anim.mov
+# Alter Speicherort (resource/brand/) fuer Uebergangszeit ebenfalls ignorieren
+resource/brand/_mark_anim_*.mov
+
+# Live-/Smoke-Test-Artefakte (regenerierbar, nicht versionieren)
+live_test_report.json
+proof_*.png
+proof_*.jpg

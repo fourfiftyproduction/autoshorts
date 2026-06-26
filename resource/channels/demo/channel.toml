@@ -1,0 +1,31 @@
+# Demo-Kanal — generisches Beispiel-Preset.
+# Kopiere diesen Ordner nach  resource/channels/<dein-slug>/ , passe die Felder
+# an und lade ihn in die DB:   python -m scripts.add_channel --preset <dein-slug>
+# Brand-Assets (watermark.png, outro.mp4, mark.png, plate.png, …) sind optional
+# und werden per Konvention aufgelöst; fehlen sie, läuft alles fail-soft weiter.
+name = "Demo Channel"
+niche = """one surprising, well-sourced fact per short about science and the natural world — explained simply, no fluff"""
+handle = "@demo"
+tagline = "One curious fact at a time."
+audience = """curious people who scroll for a quick 'huh, I didn't know that' moment"""
+persona = """a friendly, clear explainer — accurate but plainspoken, calm curiosity over hype"""
+language = "en"
+caption_font = "Arial Black"
+caption_highlight = "#1CA3C7"
+
+# Bildquellen-Reihenfolge (Asset-Router). Keyless-first, fail-soft, ohne nasa.
+asset_priority = ["pexels", "pixabay", "cloudflare", "pollinations"]
+
+# Kurze Stil-Leitplanken, fließen in Bild- und Skript-Prompts ein.
+visual_guide = """clean, well-lit, real footage where possible; avoid busy or low-quality stock; one clear subject per shot"""
+format_guide = """hook in the first 2 seconds; one idea per short; concrete numbers over vague claims; end on a small payoff"""
+
+publish_slots = [12, 17, 20]
+publish_tz = "America/New_York"
+
+# Täglicher Auto-Modus im Demo-Preset standardmäßig AUS.
+daily_enabled = false
+daily_count = 1
+
+# Dateiname relativ zu secrets/ (gitignored); pro Kanal eigener Token nach OAuth-Login.
+youtube_token_path = "youtube_token.json"

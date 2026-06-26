@@ -1,0 +1,23 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlmodel>=0.0.21
+httpx>=0.27
+playwright>=1.45
+google-api-python-client>=2.140
+google-auth-oauthlib>=1.2
+loguru>=0.7
+imageio-ffmpeg>=0.4
+moviepy>=2.0          # Popup-Bounce-Clips + Outro-Logo-Animation (Build-Time)
+Pillow>=10.0          # Sticker-Cards + Emoji-Compositing
+trafilatura>=1.8
+pytest>=8.0
+pytest-asyncio>=0.23
+discord.py>=2.4
+tzdata>=2024.1  # zoneinfo-Daten für publish_tz-Slots (Windows/frische venvs haben keine System-tz-DB)
+
+# Eingegliederter MoneyPrinterTurbo-Slice (backend/vendor/mpt) — frueher nur im MPT-venv:
+toml>=0.10               # MPT-Config-Loader (secrets/mpt_config.toml)
+edge-tts>=7.0            # TTS (voice.py, harter Import)
+openai>=1.0              # LLM- + TTS-Clients (llm.py, voice.py, material.py)
+requests>=2.31           # HTTP-Calls in material/voice/llm
+google-generativeai>=0.8 # Gemini-Provider (llm.py, lazy import im gemini-Branch)
